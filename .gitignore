@@ -1,0 +1,18 @@
+# Node and env
+node_modules/
+.env
+npm-debug.log*
+yarn-error.log*
+.DS_Store
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+
+# Docker
+.dockerignore
+**/dist
+**/build
+
